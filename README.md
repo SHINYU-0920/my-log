@@ -1,37 +1,13 @@
-# git_homework
 
-#### 介绍
-Git课程作业仓库
+# Git日志仓库
+姓名：郭奕涵
+专业：大功率半导体科学与工程
 
-#### 软件架构
-软件架构说明
+## 为什么选这门课
+这门课是学院的必修课程。版本控制是工科项目必备工具，后续我要做半导体仿真相关项目，需要记录代码、文档的迭代过程，Git可以很好地管理项目文件，方便复盘与协作。
 
+## 这学期想造什么
+本学期希望熟练掌握Git基础操作，能够独立管理项目文档；结合本专业，尝试搭建半导体仿真代码仓库，记录仿真参数修改、结果迭代，为后续课程设计与竞赛打好基础。
 
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+## 踩坑记录
+在本地Git Bash配置用户名时，复制命令会意外换行，导致命令报错，改为网页端直接编辑README完成提交。
