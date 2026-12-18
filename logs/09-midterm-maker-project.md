@@ -10,11 +10,11 @@
 
 复刻 Mikuru 电子宠物，最花时间的是一块点不亮的屏幕。
 
-## 项目记录
+## 项目成品
 
-![项目用到的 Tang Nano 9K 开发板](../assets/09/09-tang-nano-9k.jpg)
+[![Mikuru 电子宠物](../assets/09/09-mikuru-pet.jpg)](../assets/09/09-mikuru-demo.mp4)
 
-*项目期间用到的 Tang Nano 9K 开发板（12.04 摄）*
+*复刻的 Mikuru 电子宠物。点击图片播放演示视频（4.57 秒）。*
 
 ---
 
