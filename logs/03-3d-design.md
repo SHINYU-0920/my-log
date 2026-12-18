@@ -12,4 +12,4 @@
 
 ---
 
-[← 返回日志归档](../README.md)　｜　[04 3D 打印 →](04-3d-printing.md)
+[← 02 个人信息与踩坑记录](02-about-and-pitfalls.md)　｜　[返回日志归档](../README.md)　｜　[04 3D 打印 →](04-3d-printing.md)

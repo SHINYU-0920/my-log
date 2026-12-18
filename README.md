@@ -12,11 +12,31 @@
 
 ---
 
-`LOG_ENTRIES 09`　`PERIOD 10.14 — 12.10`　`STATUS IN PROGRESS`
+`LOG_ENTRIES 11`　`PERIOD 10.06 — 12.10`　`STATUS IN PROGRESS`
 
 ## [PROJECT.ARCHIVE]
 
 *WEEKLY LOG UPDATES*
+
+### [01] 仓库初始化
+
+`INITIAL COMMIT` · `10.06` · `COMPLETED`
+
+初始化 Git 课程仓库，完成第一次提交
+
+[VIEW LOG →](logs/01-initial-commit.md)
+
+---
+
+### [02] 个人信息与踩坑记录
+
+`ABOUT & PITFALLS` · `10.06` · `COMPLETED`
+
+补上姓名、专业、选课原因、学期目标和一次 Git 配置踩坑
+
+[VIEW LOG →](logs/02-about-and-pitfalls.md)
+
+---
 
 ### [03] 3D 设计
 
