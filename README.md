@@ -42,7 +42,7 @@
 
 `3D DESIGN` · `10.14` · `COMPLETED`
 
-用 Fusion 360 做了一枚刻着自己网名的戒指
+用 Fusion 360 建模了一枚刻有 GYH 的戒指
 
 [VIEW LOG →](logs/03-3d-design.md)
 
@@ -52,7 +52,7 @@
 
 `3D PRINTING` · `10.14 - 11.12` · `COMPLETED`
 
-给老师打印的创意笔筒
+为老师制作的创意笔筒
 
 [VIEW LOG →](logs/04-3d-printing.md)
 
@@ -62,7 +62,7 @@
 
 `ELECTRONICS SOLDERING` · `10.19` · `COMPLETED`
 
-虚焊、歪针脚、锡给太多，一节课全踩了一遍
+从洞洞板到贴片 LED，这轮焊接练习把常见问题碰了个遍
 
 [VIEW LOG →](logs/05-electronics-soldering.md)
 
@@ -72,7 +72,7 @@
 
 `C LANGUAGE` · `10.28` · `COMPLETED`
 
-先卡在装 Debian，再卡在语法：逻辑相通，语法要重学
+安装 Debian 先卡一轮，C 的语法又得重新适应；逻辑相通，写法要重练
 
 [VIEW LOG →](logs/06-c-language.md)
 
@@ -82,7 +82,7 @@
 
 `EMBEDDED COMPUTING` · `11.17 - 11.19` · `COMPLETED`
 
-一块 ESP32-S2，从点灯做到用手机控制舵机
+用一块 ESP32-S2 点亮 LED，再做到用手机遥控舵机
 
 [VIEW LOG →](logs/07-embedded-computing.md)
 
@@ -92,7 +92,7 @@
 
 `MOTOR PROJECT` · `11.19` · `COMPLETED`
 
-步进电机只会抖一下，不是代码问题，是接线
+步进电机只抖不转，追到最后才发现问题出在接线
 
 [VIEW LOG →](logs/08-motor-project.md)
 
@@ -102,7 +102,7 @@
 
 `MIDTERM MAKER PROJECT` · `12.02 - 12.10` · `COMPLETED`
 
-复刻 Mikuru 电子宠物，最花时间的是一块点不亮的屏幕
+复刻了一只 Mikuru 电子宠物，最磨人的是那块迟迟不亮的屏幕
 
 [VIEW LOG →](logs/09-midterm-maker-project.md)
 
@@ -112,7 +112,7 @@
 
 `PCB DESIGN` · `11.25` · `COMPLETED`
 
-把插画轮廓做成板框，做一枚电子头像徽章
+把插画轮廓设计成 PCB 板框，做成头像电子徽章
 
 [VIEW LOG →](logs/10-pcb-design.md)
 
@@ -122,7 +122,7 @@
 
 `LECTURE & COMPANY VISIT` · `11.26` · `COMPLETED`
 
-第一次把一颗芯片的来路看全，也第一次进洁净车间
+讲座加企业参观，第一次看清一枚芯片的来龙去脉，也第一次踏进洁净车间
 
 [VIEW LOG →](logs/11-lectures-and-company-visit.md)
 

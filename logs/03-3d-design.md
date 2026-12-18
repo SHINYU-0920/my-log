@@ -8,19 +8,19 @@
 
 `COMPLETED` · `2026.10.14`
 
-用 Fusion 360 做了一枚刻着自己网名的戒指。
+用 Fusion 360 建模了一枚刻有 GYH 的戒指。
 
 ## 建模记录
 
-在 Fusion 360 里完成戒指建模，把 GYH 刻在戒圈上。
+戒圈在 Fusion 360 中成形，随后加上 GYH 刻字。
 
 ![Fusion 360 中的戒指模型](../assets/03/03-ring-perspective.jpg)
 
-*戒指模型：戒圈上刻着 GYH*
+*Fusion 360 中的戒圈与 GYH 刻字*
 
-![戒指正视图](../assets/03/03-ring-front.jpg)
+![戒指正视视角](../assets/03/03-ring-front.jpg)
 
-*戒指正视图*
+*戒指正视视角*
 
 ---
 
