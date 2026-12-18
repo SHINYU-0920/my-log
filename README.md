@@ -52,7 +52,7 @@
 
 `3D PRINTING` · `10.14 - 11.12` · `COMPLETED`
 
-给美术生朋友做的画板置物架，最后寄过去用上了
+给老师打印的创意笔筒
 
 [VIEW LOG →](logs/04-3d-printing.md)
 
