@@ -1,13 +1,115 @@
+<div align="center">
 
-# Git日志仓库
-姓名：郭奕涵
-专业：大功率半导体科学与工程
+# YIHAN GUO
 
-## 为什么选这门课
-这门课是学院的必修课程。版本控制是工科项目必备工具，后续我要做半导体仿真相关项目，需要记录代码、文档的迭代过程，Git可以很好地管理项目文件，方便复盘与协作。
+**郭奕涵**
 
-## 这学期想造什么
-本学期希望熟练掌握Git基础操作，能够独立管理项目文档；结合本专业，尝试搭建半导体仿真代码仓库，记录仿真参数修改、结果迭代，为后续课程设计与竞赛打好基础。
+`从代码到实物 · 个人日志`
 
-## 踩坑记录
-在本地Git Bash配置用户名时，复制命令会意外换行，导致命令报错，改为网页端直接编辑README完成提交。
+`大功率半导体科学与工程`　·　`2026 FALL`
+
+</div>
+
+---
+
+`LOG_ENTRIES 09`　`PERIOD 10.14 — 12.10`　`STATUS IN PROGRESS`
+
+## [PROJECT.ARCHIVE]
+
+*WEEKLY LOG UPDATES*
+
+### [03] 3D 设计
+
+`3D DESIGN` · `10.14` · `COMPLETED`
+
+用 Fusion 360 做了一枚刻着自己网名的戒指
+
+[VIEW LOG →](logs/03-3d-design.md)
+
+---
+
+### [04] 3D 打印
+
+`3D PRINTING` · `10.14 - 11.12` · `COMPLETED`
+
+给美术生朋友做的画板置物架，最后寄过去用上了
+
+[VIEW LOG →](logs/04-3d-printing.md)
+
+---
+
+### [05] 电子焊接
+
+`ELECTRONICS SOLDERING` · `10.19` · `COMPLETED`
+
+虚焊、歪针脚、锡给太多，一节课全踩了一遍
+
+[VIEW LOG →](logs/05-electronics-soldering.md)
+
+---
+
+### [06] C语言入门
+
+`C LANGUAGE` · `10.28` · `COMPLETED`
+
+先卡在装 Debian，再卡在语法：逻辑相通，语法要重学
+
+[VIEW LOG →](logs/06-c-language.md)
+
+---
+
+### [07] 嵌入式计算
+
+`EMBEDDED COMPUTING` · `11.17 - 11.19` · `COMPLETED`
+
+一块 ESP32-S2，从点灯做到用手机控制舵机
+
+[VIEW LOG →](logs/07-embedded-computing.md)
+
+---
+
+### [08] 电机项目
+
+`MOTOR PROJECT` · `11.19` · `COMPLETED`
+
+步进电机只会抖一下，不是代码问题，是接线
+
+[VIEW LOG →](logs/08-motor-project.md)
+
+---
+
+### [09] 中期创客项目
+
+`MIDTERM MAKER PROJECT` · `12.02 - 12.10` · `COMPLETED`
+
+复刻 Mikuru 电子宠物，最花时间的是一块点不亮的屏幕
+
+[VIEW LOG →](logs/09-midterm-maker-project.md)
+
+---
+
+### [10] PCB 设计
+
+`PCB DESIGN` · `11.25` · `COMPLETED`
+
+把插画轮廓做成板框，做一枚电子头像徽章
+
+[VIEW LOG →](logs/10-pcb-design.md)
+
+---
+
+### [11] 讲座与企业参观
+
+`LECTURE & COMPANY VISIT` · `11.26` · `COMPLETED`
+
+第一次把一颗芯片的来路看全，也第一次进洁净车间
+
+[VIEW LOG →](logs/11-lectures-and-company-visit.md)
+
+---
+
+<div align="center">
+
+`YIHAN GUO` · `2026 FALL`
+
+</div>
