@@ -341,11 +341,13 @@ a:hover {
 }
 
 .hero-subtitle {
-  margin: 12px 0 0;
+  max-width: 46em;
+  margin: 12px auto 0;
   color: var(--muted);
   font-family: var(--mono);
-  font-size: .64rem;
-  letter-spacing: .18em;
+  font-size: .62rem;
+  line-height: 1.75;
+  letter-spacing: .10em;
   text-transform: uppercase;
 }
 
@@ -543,11 +545,20 @@ a:hover {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.archive-item {
+  display: flex;
+  min-width: 0;
 }
 
 .log-card {
   position: relative;
   display: flex;
+  flex: 1;
   flex-direction: column;
   padding: 22px 22px 20px;
   overflow: hidden;
@@ -611,6 +622,25 @@ a:hover {
   border-radius: 50%;
   background: var(--green);
   box-shadow: 0 0 0 4px rgba(0, 163, 108, .10);
+}
+
+.log-card.pending {
+  border-style: dashed;
+  background: rgba(255, 255, 255, .58);
+}
+
+.log-card.pending .log-status {
+  background: #d88900;
+  box-shadow: 0 0 0 4px rgba(216, 137, 0, .10);
+}
+
+.log-card.pending .log-date,
+.log-card.pending .log-more {
+  color: #a96300;
+}
+
+.log-card.pending .log-summary {
+  color: var(--muted);
 }
 
 .log-title {
@@ -793,6 +823,36 @@ a:hover {
   height: 6px;
   border-radius: 50%;
   background: var(--green);
+}
+
+.status-pill.pending {
+  color: #a96300;
+  border-color: rgba(169, 99, 0, .22);
+  background: rgba(216, 137, 0, .08);
+}
+
+.status-pill.pending::before {
+  background: #d88900;
+}
+
+.placeholder-note {
+  margin-top: 24px;
+  padding: 28px 24px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .55);
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.placeholder-note strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: .60rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
 
 .log-lead {
