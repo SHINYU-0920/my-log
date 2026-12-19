@@ -806,6 +806,10 @@ a:hover {
   text-transform: uppercase;
 }
 
+.log-group {
+  margin: 0 0 18px;
+}
+
 .status-pill {
   display: inline-flex;
   align-items: center;

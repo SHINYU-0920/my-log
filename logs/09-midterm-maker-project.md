@@ -10,6 +10,16 @@
 
 复刻了一只 Mikuru 电子宠物，最磨人的是那块迟迟不亮的屏幕。
 
+## 小组合影
+
+![期中项目小组留影](../assets/09/09-midterm-group.jpg)
+
+*期中项目小组留影*
+
+![展示复刻的 Mikuru 电子宠物](../assets/09/09-midterm-group-project.jpg)
+
+*我们和复刻的 Mikuru 电子宠物*
+
 ## 项目成品
 
 [![Mikuru 电子宠物](../assets/09/09-mikuru-pet.jpg)](../assets/09/09-mikuru-demo.mp4)
