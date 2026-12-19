@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>12：激光切割 · YIHAN GUO</title>
-  <meta name="description" content="这一节尚未记录。">
+  <meta name="description" content="激光切割不是按一下开始，而是先把线条、材料和参数对齐，再让图形落到材料上。">
   <meta name="author" content="郭奕涵">
   <meta name="theme-color" content="#f7f8f5">
   <meta property="og:title" content="12：激光切割 · YIHAN GUO">
-  <meta property="og:description" content="这一节尚未记录。">
+  <meta property="og:description" content="激光切割不是按一下开始，而是先把线条、材料和参数对齐，再让图形落到材料上。">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="style.css">
@@ -41,13 +41,23 @@
       </p>
       <h1>12：激光切割</h1>
       <p class="log-meta">
-        <span class="status-pill pending">PENDING</span>
-        <span>待补充</span>
+        <span class="status-pill">COMPLETED</span>
+        <span>2026.12.17</span>
       </p>
-      <p class="log-lead">这一节尚未记录。</p>
+      <p class="log-lead">激光切割不是按一下开始，而是先把线条、材料和参数对齐，再让图形落到材料上。</p>
     </header>
 
-    <div class="placeholder-note"><strong>TO BE CONTINUED</strong>这一节还没有留下记录。</div>
+    <article class="prose">
+<h2>从加法到减法</h2>
+<p>3D 打印是一层层把材料堆起来，激光切割则是在一整张材料上把图形切出来。做之前先要把头像轮廓整理成闭合的矢量线：外框、内部切割线和需要保留的部分要分清楚，不能有断线、重复线或没有闭合的节点。否则机器会按错误的路径走，切出来的东西和屏幕上的设计稿对不上。</p>
+<p><img loading="lazy" decoding="async" src="assets/12/12-laser-cut-design.jpg" alt="激光切割前的头像轮廓与边界"></p>
+<p><em>激光切割前的头像轮廓与边界</em></p>
+<h2>参数要试，不要猜</h2>
+<p>同样的图形，换一种材料或厚度，功率和速度就要重新调。先找边角切一小段，看有没有切透、切缝有多宽、边缘会不会发黑，再决定整块的参数。焦点、吹气和固定也不只是为了“切得动”，它们直接影响切缝、焦痕和零件能不能完整取下来。</p>
+<h2>看到同一张图变成实物</h2>
+<p>图形在软件里只是一圈线，切出来以后就有了厚度和边缘。把零件从板材上取下来、清理毛边，再和前面做的头像轮廓对照，会有一种很具体的感觉：同一个头像从屏幕里的线条，变成了手里可以触摸的实物。这一节让我更清楚，数字制造不是按一下开始键，而是把格式、材料、机器和误差一项项对齐。</p>
+
+    </article>
 
     <nav class="log-pagination" aria-label="上一条与下一条日志">
       <a class="pagination-card previous" href="11.html">

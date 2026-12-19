@@ -39,7 +39,7 @@ Gitee 仓库本身不提供网页托管（Pages 服务已下线），线上访�
 - [12：激光切割](https://shinyu-0920.github.io/my-log/12.html)
 - [13：期末创新项目](https://shinyu-0920.github.io/my-log/13.html)
 
-第 12、13 节目前是占位页，内容待补充。
+第 13 节目前是占位页，内容待补充。
 
 ## 本地查看
 
