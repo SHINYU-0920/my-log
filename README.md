@@ -6,10 +6,12 @@
 
 ## 👉 在线浏览（看这个）
 
-**<https://shinyu-0920.github.io/my-log/>**
+### [点击这里打开在线网站 →](https://shinyu-0920.github.io/my-log/)
+
+**[https://shinyu-0920.github.io/my-log/](https://shinyu-0920.github.io/my-log/)**
 
 > 这个仓库里的 `.html` 是源码，在 Gitee / GitHub 的网页上点开只会显示代码文本，不会渲染成网页。
-> 想看真正的样子（排版、照片、视频），请打开上面那个网址。
+> Gitee 本身不能运行 HTML 页面；想看真正的样子（排版、照片、视频），请点击上面的蓝色链接，**不要点文件列表里的 `.html`**。
 
 ## 说明
 
@@ -42,6 +44,8 @@ Gitee 仓库本身不提供网页托管（Pages 服务已下线），线上访�
 ## 本地查看
 
 下载仓库后双击 `index.html` 即可，无需服务器；请不要直接点 Gitee / GitHub 网页里的 `.html`，那里只会显示源码。
+
+如果是在 Gitee 首页看 README，请直接点最上面的“点击这里打开在线网站”蓝色链接；Gitee 上的 `.html` 文件无法变成可浏览的网页。
 
 ## 文件说明
 
