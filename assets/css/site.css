@@ -305,6 +305,41 @@ a:hover {
   text-indent: .42em;
 }
 
+.hero-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 100%;
+  margin: 14px 0 0;
+  padding: 7px 12px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .55);
+  font-size: .78rem;
+  line-height: 1.2;
+}
+
+.hero-group .group-label {
+  color: var(--blue);
+  font-family: var(--mono);
+  font-size: .54rem;
+  letter-spacing: .14em;
+}
+
+.hero-group .group-sep {
+  width: 1px;
+  height: 12px;
+  background: var(--line-strong);
+}
+
+.hero-group .group-name {
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+
 .hero-subtitle {
   margin: 12px 0 0;
   color: var(--muted);
@@ -1045,6 +1080,12 @@ a:hover {
   .hero-cn {
     letter-spacing: .32em;
     text-indent: .32em;
+  }
+
+  .hero-group {
+    gap: 8px;
+    padding: 6px 10px;
+    font-size: .72rem;
   }
 
   .bio-card {
