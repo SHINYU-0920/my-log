@@ -643,6 +643,21 @@ a:hover {
   color: var(--muted);
 }
 
+.log-card.ongoing {
+  border-color: rgba(0, 102, 204, .28);
+  background: rgba(255, 255, 255, .74);
+}
+
+.log-card.ongoing .log-status {
+  background: var(--blue);
+  box-shadow: 0 0 0 4px rgba(0, 102, 204, .10);
+}
+
+.log-card.ongoing .log-date,
+.log-card.ongoing .log-more {
+  color: var(--blue);
+}
+
 .log-title {
   position: relative;
   z-index: 1;
@@ -839,6 +854,16 @@ a:hover {
   background: #d88900;
 }
 
+.status-pill.ongoing {
+  color: var(--blue);
+  border-color: rgba(0, 102, 204, .22);
+  background: rgba(0, 102, 204, .08);
+}
+
+.status-pill.ongoing::before {
+  background: var(--blue);
+}
+
 .placeholder-note {
   margin-top: 24px;
   padding: 28px 24px;
@@ -956,6 +981,28 @@ a:hover {
   background: rgba(17, 35, 63, .05);
   font-family: var(--mono);
   font-size: .86em;
+}
+
+.prose pre {
+  margin: 1.4em 0;
+  padding: 16px 18px;
+  overflow-x: auto;
+  color: #334155;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(17, 35, 63, .04);
+  font-family: var(--mono);
+  font-size: .82rem;
+  line-height: 1.7;
+}
+
+.prose pre code {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
 }
 
 .prose ul,
