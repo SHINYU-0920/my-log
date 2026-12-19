@@ -57,6 +57,9 @@
 <p><strong>项目名称：</strong> 芯分台——基于 ESP32 的半导体固晶后缺片检测与自动分选系统</p>
 <p><strong>一句话产品定义：</strong> 用桌面级转盘机构与单光电双读策略，低成本模拟半导体封装线上的固晶后缺片检测、自动分选与良率实时统计。</p>
 <p><strong>我的分工：</strong> 我是 C 同学，负责电机与电路：42 步进电机、TMC2208 驱动、供电与 STEP/DIR 角度控制。</p>
+<h2>项目设计卡</h2>
+<p><img loading="lazy" decoding="async" src="assets/13/13-project-design-card.jpg" alt="Hackathon 项目设计卡"></p>
+<p><em>期末项目 Hackathon 设计卡（BF-15，项目概述）</em></p>
 <h2>团队分工</h2>
 <ul>
 <li><strong>A 同学（组长/主控）</strong>：ESP32 主程序状态机、串口通信、模块接口定义与整机联调。</li>
@@ -65,7 +68,15 @@
 <li><strong>D 同学（光电检测与样片）</strong>：槽型光电传感器标定与模拟芯片（P/Q 遮光片）制作。</li>
 <li><strong>E 同学（OLED 与展示）</strong>：OLED 良率统计界面、测试记录与展示物料。</li>
 </ul>
-<h2>设计日志</h2>
+<h2>项目现场</h2>
+<div class="photo-grid">
+  <figure><img loading="lazy" decoding="async" src="assets/13/13-team-a.jpg" alt="A 同学在联调 OLED 与检测模块"><figcaption>A 同学：OLED 与主控联调</figcaption></figure>
+  <figure><img loading="lazy" decoding="async" src="assets/13/13-team-b.jpg" alt="B 同学在整理机械结构方案"><figcaption>B 同学：机械结构方案</figcaption></figure>
+  <figure><img loading="lazy" decoding="async" src="assets/13/13-team-d.jpg" alt="D 同学在核对检测逻辑"><figcaption>D 同学：检测逻辑与样片</figcaption></figure>
+  <figure><img loading="lazy" decoding="async" src="assets/13/13-team-e-1.jpg" alt="E 同学在准备连接线"><figcaption>E 同学：准备连接线</figcaption></figure>
+  <figure><img loading="lazy" decoding="async" src="assets/13/13-team-e-2.jpg" alt="E 同学在焊接显示模块"><figcaption>E 同学：焊接显示模块</figcaption></figure>
+  <figure><img loading="lazy" decoding="async" src="assets/13/13-team-e-3.jpg" alt="E 同学在检查焊点"><figcaption>E 同学：检查焊点</figcaption></figure>
+</div><h2>设计日志</h2>
 <h3>周六下午（14:00—18:00）</h3>
 <ul>
 <li><strong>方案迭代与简化</strong>：整机布局确定为 6 点人工上料、9 点槽型光电检测、12 点良品盒、3 点不良品盒；检测方案简化为一个槽型光电开关分两次读取 P/Q 位置，减少传感器依赖。</li>
@@ -85,6 +96,8 @@
 <p><img loading="lazy" decoding="async" src="assets/13/13-motor-wiring.jpg" alt="期末项目联调：检查步进电机和驱动接线"></p>
 <p><em>期末项目联调：检查步进电机和驱动接线（12.19 摄）</em></p>
 <p>12.19 下午联调步进电机时，遇到了接线接触不良的问题。线看起来已经接上，但很容易接触不上，排查了很久才把接线处理好。对我来说，这次最需要的不是继续改程序，而是先把电源、驱动和电机之间的连接一段段确认，再回头检查 STEP/DIR 信号。</p>
+<p><a href="assets/13/13-motor-test.mp4"><img loading="lazy" decoding="async" src="assets/13/13-motor-test-poster.jpg" alt="我测试 42 步进电机"></a></p>
+<p><em>我测试 42 步进电机的视频（6 秒，点击播放）。</em></p>
 <h2>硬件与技术栈</h2>
 <p><strong>硬件清单：</strong> ESP32-C3 主控、42 步进电机 + TMC2208 驱动器、槽型光电开关、OLED 显示屏、3D 打印结构件与激光切割板材、模拟芯片样片。</p>
 <p><strong>工具链：</strong> Arduino IDE（C++）、Bambu Studio、Gitee 版本管理。</p>
