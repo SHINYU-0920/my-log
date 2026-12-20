@@ -20,6 +20,11 @@
 
 *我们和复刻的 Mikuru 电子宠物*
 
+<details>
+  <summary>查看原图库截图（含拍摄时间、直方图和地点）</summary>
+  <a href="../assets/09/09-midterm-gallery.jpg" target="_blank" rel="noopener"><img src="../assets/09/09-midterm-gallery.jpg" alt="原图库截图，包含下方拍摄信息与定位地图"></a>
+</details>
+
 ## 项目成品
 
 [![Mikuru 电子宠物](../assets/09/09-mikuru-pet.jpg)](../assets/09/09-mikuru-demo.mp4)
